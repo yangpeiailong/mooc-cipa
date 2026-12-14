@@ -1,0 +1,8 @@
+{
+  "run": "deepseek:deepseek-flash",
+  "model": "deepseek_deepseek-flash",
+  "macro_f1": 0.7405,
+  "kappa": 0.8399,
+  "n_eval": 1170,
+  "selected_at": "2026-12-10 09:32:11"
+}

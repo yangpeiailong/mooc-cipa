@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1320px;
+    background: #fff;
+    font-family: "Times New Roman", Times, serif;
+    color: #000;
+    padding: 10px 24px;
+  }
+  .row { display: flex; align-items: stretch; margin-bottom: 7px; justify-content: space-between; }
+  .stage {
+    width: 150px; flex: none;
+    background: #E6E6E6; border: 1px solid #7A7A7A; border-radius: 7px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-size: 21px; font-weight: bold; line-height: 1.22; padding: 6px;
+  }
+  .lane {
+    flex: 1; margin-left: 9px;
+    border: 1.5px dashed #ADADAD; border-radius: 7px;
+    padding: 9px 11px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: #fff;
+  }
+  .arrow { flex: none; width: 22px; text-align: center; font-size: 20px; color: #000; }
+
+  .card {
+    background: #fff; border: 1px solid #9E9E9E; border-radius: 6px;
+    padding: 7px 10px; display: flex; gap: 9px; align-items: flex-start;
+  }
+  .card.panel { background: #fff; border-color: #9E9E9E; }
+  .card.warm  { background: #fff; border: 1.4px solid #000; }
+
+  .ico { flex: none; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; }
+  .ico svg { width: 34px; height: 34px; }
+
+  .ctitle { font-size: 19.5px; font-weight: bold; line-height: 1.2; }
+  .cbody  { font-size: 16.5px; line-height: 1.3; margin-top: 1px; }
+  .note   { font-size: 15.5px; line-height: 1.3; }
+
+  .chips { display: flex; gap: 5px; margin-top: 5px; flex-wrap: wrap; }
+  .chip {
+    font-size: 15px; padding: 1px 7px; border-radius: 8px;
+    background: #fff; border: 1px solid #B5B5B5; color: #000;
+  }
+  .chip.mid  { border-color: #7A7A7A; }
+  .chip.dark { border: 1.4px solid #000; }
+
+  table.mini { border-collapse: collapse; font-size: 16px; margin-top: 4px; }
+  table.mini th, table.mini td { border: 1px solid #A8A8A8; padding: 1px 8px; text-align: center; }
+  table.mini th { background: #fff; font-weight: bold; border-bottom: 1.4px solid #000; }
+  table.mini td.l { text-align: left; }
+
+  .caption { font-size: 14.5px; margin-top: 3px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<div class="row">
+  <div class="stage">Review<br>corpora</div>
+  <div class="lane">
+    <div class="card panel" style="width:296px">
+      <div class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.5">
+          <ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/>
+          <path d="M4.5 5.5v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-6"/>
+          <path d="M4.5 11.5v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-6"/>
+        </svg>
+      </div>
+      <div>
+        <div class="ctitle">Chinese MOOC platform</div>
+        <div class="cbody">course reviews with<br>iteration tags</div>
+        <div class="caption">unit of analysis: the mention</div>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card panel" style="width:296px">
+      <div class="ico">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.5">
+          <ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/>
+          <path d="M4.5 5.5v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-6"/>
+          <path d="M4.5 11.5v6c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-6"/>
+        </svg>
+      </div>
+      <div>
+        <div class="ctitle">Coursera mirror</div>
+        <div class="cbody">same aspect scheme,<br>separate corpus</div>
+        <div class="caption">one scheme, two languages</div>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card" style="width:352px">
+      <div>
+        <div class="ctitle">Why mentions, not counts</div>
+        <svg width="330" height="72" viewBox="0 0 330 72">
+          <g fill="#fff" stroke="#7A7A7A">
+            <circle cx="14" cy="13" r="7"/><circle cx="38" cy="13" r="7"/><circle cx="62" cy="13" r="7"/>
+            <circle cx="86" cy="13" r="7"/><circle cx="110" cy="13" r="7"/><circle cx="134" cy="13" r="7"/>
+            <circle cx="158" cy="13" r="7"/><circle cx="182" cy="13" r="7"/><circle cx="206" cy="13" r="7"/>
+            <circle cx="230" cy="13" r="7"/>
+          </g>
+          <g fill="#000" stroke="#000">
+            <circle cx="38" cy="13" r="7"/><circle cx="110" cy="13" r="7"/><circle cx="182" cy="13" r="7"/>
+            <circle cx="206" cy="13" r="7"/>
+          </g>
+          <text x="0" y="42" font-size="12.5" fill="#000" font-family="Times New Roman">one review, several aspects</text>
+          <text x="0" y="56" font-size="12.5" fill="#000" font-family="Times New Roman">a long complaint still counts once</text>
+          <text x="0" y="70" font-size="12.5" fill="#000" font-family="Times New Roman">rating mix kept for later stratification</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2 -->
+<div class="row">
+  <div class="stage">Aspect<br>system</div>
+  <div class="lane">
+    <div class="card" style="width:392px">
+      <div>
+        <div class="ctitle">Pruning funnel</div>
+        <svg width="366" height="84" viewBox="0 0 366 84">
+          <polygon points="2,2 190,2 170,26 22,26" fill="#fff" stroke="#9E9E9E"/>
+          <text x="46" y="19" font-size="13.5" fill="#000" font-family="Times New Roman">candidate pool</text>
+          <polygon points="30,30 164,30 148,54 46,54" fill="#fff" stroke="#7A7A7A"/>
+          <text x="70" y="47" font-size="13" fill="#000" font-family="Times New Roman">co-mention &#966;</text>
+          <polygon points="52,58 152,58 144,82 60,82" fill="#fff" stroke="#000" stroke-width="1.4"/>
+          <text x="82" y="75" font-size="12.5" fill="#000" font-family="Times New Roman">CVI screen</text>
+          <text x="206" y="16" font-size="13" fill="#000" font-family="Times New Roman">from prior studies</text>
+          <text x="206" y="44" font-size="13" fill="#000" font-family="Times New Roman">pairs that co-occur</text>
+          <text x="206" y="72" font-size="13" fill="#000" font-family="Times New Roman">experts keep or drop</text>
+        </svg>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card" style="width:632px">
+      <div>
+        <div class="ctitle">Aspects kept only if they survive both filters</div>
+        <div class="chips">
+          <span class="chip">content</span><span class="chip mid">resources and assignments</span><span class="chip dark">teaching and teacher</span>
+        </div>
+        <div class="cbody" style="margin-top:6px">candidates drop when they almost always co-occur with another aspect,<br>or when experts judge them unclear; the retained set is reported with the results</div>
+        <div class="caption">an aspect with no workload contrast stays descriptive and is never priced</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3 -->
+<div class="row">
+  <div class="stage">Labels and<br>validation</div>
+  <div class="lane">
+    <div class="card panel" style="width:566px">
+      <div>
+        <div class="ctitle">Label protocol</div>
+        <svg width="326" height="100" viewBox="0 0 326 100">
+          <rect x="0" y="2" width="94" height="38" rx="5" fill="#fff" stroke="#7A7A7A"/>
+          <text x="9" y="19" font-size="12.5" fill="#000" font-family="Times New Roman">stratified</text>
+          <text x="9" y="34" font-size="12.5" fill="#000" font-family="Times New Roman">gold sample</text>
+          <line x1="98" y1="21" x2="114" y2="21" stroke="#000" stroke-width="1.3"/>
+          <polygon points="118,21 110,17 110,25" fill="#000"/>
+          <rect x="122" y="2" width="94" height="38" rx="5" fill="#fff" stroke="#7A7A7A"/>
+          <text x="131" y="19" font-size="12.5" fill="#000" font-family="Times New Roman">two raters,</text>
+          <text x="131" y="34" font-size="12.5" fill="#000" font-family="Times New Roman">independently</text>
+          <line x1="220" y1="21" x2="236" y2="21" stroke="#000" stroke-width="1.3"/>
+          <polygon points="240,21 232,17 232,25" fill="#000"/>
+          <rect x="244" y="2" width="82" height="38" rx="5" fill="#fff" stroke="#7A7A7A"/>
+          <text x="251" y="19" font-size="12.5" fill="#000" font-family="Times New Roman">gate check</text>
+          <text x="251" y="34" font-size="12.5" fill="#000" font-family="Times New Roman">vs thresholds</text>
+          <line x1="285" y1="42" x2="285" y2="58" stroke="#000" stroke-width="1.3"/>
+          <polygon points="285,62 280,54 290,54" fill="#000"/>
+          <rect x="192" y="62" width="134" height="30" rx="5" fill="#fff" stroke="#000" stroke-dasharray="4 3"/>
+          <text x="200" y="81" font-size="12.5" fill="#000" font-family="Times New Roman">third rater: arbitrate</text>
+          <text x="0" y="78" font-size="12" fill="#000" font-family="Times New Roman">fail &#8594; dispute</text>
+          <text x="0" y="92" font-size="12" fill="#000" font-family="Times New Roman">pass &#8594; labels accepted</text>
+        </svg>
+        <div class="caption">labels are used only after the gate passes</div>
+      </div>
+      <div style="width:186px; padding-top:14px">
+        <div class="note">candidate labelers</div>
+        <div class="note">are shortlisted on</div>
+        <div class="note">the gold sample;</div>
+        <div class="caption">one is kept for the full run</div>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card" style="width:448px">
+      <div>
+        <div class="ctitle">Gates fixed before labelling</div>
+        <table class="mini">
+          <tr><th>Quantity</th><th>Threshold</th><th>If failed</th></tr>
+          <tr><td class="l">&#954; per aspect</td><td>&#8805; 0.60</td><td class="l">re-discuss</td></tr>
+          <tr><td class="l">&#954; pooled, 3-way</td><td>&#8805; 0.65</td><td class="l">arbitrate</td></tr>
+          <tr><td class="l">&#954; polarity</td><td>&#8805; 0.75</td><td class="l">arbitrate</td></tr>
+          <tr><td class="l">macro-F1 vs gold</td><td>&#8805; 0.75</td><td class="l">re-select</td></tr>
+          <tr><td class="l">CI half-width</td><td>&#8804; 0.08</td><td class="l">more data</td></tr>
+        </table>
+        <div class="caption">aspects that fail twice leave the scheme</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 4 -->
+<div class="row">
+  <div class="stage">Evidence<br>axes</div>
+  <div class="lane">
+    <div class="card panel" style="width:466px">
+      <div>
+        <div class="ctitle">Attention = mention rate</div>
+        <svg width="436" height="134" viewBox="0 0 436 134">
+          <text x="0" y="15" font-size="13" fill="#000" font-family="Times New Roman">attention(c, a) =</text>
+          <text x="124" y="15" font-size="13" fill="#000" font-family="Times New Roman">mentions of a</text>
+          <line x1="124" y1="19" x2="212" y2="19" stroke="#000"/>
+          <text x="124" y="33" font-size="13" fill="#000" font-family="Times New Roman">reviews of c</text>
+          <g fill="#fff" stroke="#8A8A8A">
+            <rect x="0" y="50" width="46" height="15" rx="3"/><rect x="52" y="50" width="46" height="15" rx="3"/>
+            <rect x="104" y="50" width="46" height="15" rx="3"/><rect x="156" y="50" width="46" height="15" rx="3"/>
+          </g>
+          <g fill="#000" stroke="#000">
+            <rect x="208" y="50" width="46" height="15" rx="3"/><rect x="260" y="50" width="46" height="15" rx="3"/>
+          </g>
+          <text x="320" y="60" font-size="12" fill="#000" font-family="Times New Roman">reviews that</text>
+          <text x="320" y="74" font-size="12" fill="#000" font-family="Times New Roman">mention a</text>
+          <text x="0" y="82" font-size="11.5" fill="#000" font-family="Times New Roman">each block = one review of the course</text>
+          <text x="0" y="100" font-size="12" fill="#000" font-family="Times New Roman">normalised inside each course: course length</text>
+          <text x="0" y="114" font-size="12" fill="#000" font-family="Times New Roman">and rating volume drop out</text>
+          <text x="0" y="128" font-size="12" fill="#000" font-family="Times New Roman">a course-level mean would hide all of this</text>
+        </svg>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card panel" style="width:520px">
+      <div>
+        <div class="ctitle">Performance = posterior, with an interval</div>
+        <svg width="490" height="112" viewBox="0 0 490 112">
+          <line x1="20" y1="88" x2="470" y2="88" stroke="#000"/>
+          <rect x="196" y="16" width="98" height="70" fill="#EDEDED"/>
+          <path d="M46 88 C 136 88, 172 24, 245 24 C 318 24, 354 88, 460 88"
+                fill="none" stroke="#000" stroke-width="2.2"/>
+          <line x1="245" y1="8" x2="245" y2="96" stroke="#000" stroke-dasharray="5 4"/>
+          <text x="204" y="8" font-size="11.5" fill="#000" font-family="Times New Roman">aspect norm</text>
+          <text x="255" y="66" font-size="11.5" fill="#000" font-family="Times New Roman">credible interval</text>
+          <text x="0" y="106" font-size="11.5" fill="#000" font-family="Times New Roman">little evidence</text>
+          <text x="404" y="106" font-size="11.5" fill="#000" font-family="Times New Roman">strong</text>
+        </svg>
+        <div class="caption">partial pooling toward the norm; an interval overlapping it yields no verdict</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 5 -->
+<div class="row">
+  <div class="stage">Cost<br>axis</div>
+  <div class="lane">
+    <div class="card warm" style="width:396px">
+      <div>
+        <div class="ctitle">Workload elicited by experts</div>
+        <svg width="366" height="92" viewBox="0 0 366 92">
+          <g font-family="Times New Roman" font-size="11.5" fill="#000">
+            <text x="28" y="10">a&#8321;</text><text x="66" y="10">a&#8322;</text><text x="104" y="10">a&#8323;</text>
+            <text x="148" y="10">&#8230; a&#8342;</text>
+          </g>
+          <g font-family="Times New Roman" font-size="11.5" fill="#000">
+            <text x="0" y="26">R1</text><text x="0" y="46">R2</text><text x="0" y="66">R3</text>
+          </g>
+          <g fill="#fff" stroke="#8A8A8A">
+            <rect x="24" y="14" width="32" height="16"/><rect x="62" y="14" width="32" height="16"/><rect x="100" y="14" width="32" height="16"/>
+            <rect x="24" y="34" width="32" height="16"/><rect x="62" y="34" width="32" height="16"/><rect x="100" y="34" width="32" height="16"/>
+            <rect x="24" y="54" width="32" height="16"/><rect x="62" y="54" width="32" height="16"/><rect x="100" y="54" width="32" height="16"/>
+          </g>
+          <g fill="#fff" stroke="#000" stroke-dasharray="4 3">
+            <rect x="140" y="14" width="46" height="16"/>
+            <rect x="140" y="34" width="46" height="16"/>
+            <rect x="140" y="54" width="46" height="16"/>
+          </g>
+          <text x="196" y="26" font-size="11.5" fill="#000" font-family="Times New Roman">one cell per aspect,</text>
+          <text x="196" y="40" font-size="11.5" fill="#000" font-family="Times New Roman">one row per rater</text>
+          <text x="196" y="60" font-size="11.5" fill="#000" font-family="Times New Roman">scale 1 to 5, anchored</text>
+          <text x="196" y="76" font-size="11.5" fill="#000" font-family="Times New Roman">filled independently</text>
+          <g stroke="#7A7A7A">
+            <rect x="24" y="78" width="14" height="9" fill="#fff"/>
+            <rect x="40" y="78" width="14" height="9" fill="#D8D8D8"/>
+            <rect x="56" y="78" width="14" height="9" fill="#ADADAD"/>
+            <rect x="72" y="78" width="14" height="9" fill="#7A7A7A"/>
+            <rect x="88" y="78" width="14" height="9" fill="#3A3A3A"/>
+            <text x="108" y="86" font-size="11.5" fill="#000" stroke="none" font-family="Times New Roman">rating scale</text>
+          </g>
+        </svg>
+        <div class="caption">agreement screened before the mean weight is used</div>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card warm" style="width:590px">
+      <div>
+        <div class="ctitle">Workload &#8594; cost</div>
+        <svg width="560" height="134" viewBox="0 0 560 134">
+          <text x="0" y="15" font-size="13.5" fill="#000" font-family="Times New Roman">cost = days(w) &#215; size factor &#215; scenario</text>
+          <text x="300" y="15" font-size="12.5" fill="#000" font-family="Times New Roman">person-days, not a rating</text>
+
+          <text x="0" y="40" font-size="12" fill="#000" font-family="Times New Roman">days(w) = 2 &#215; 20<tspan font-size="8.5" dy="-6">(w&#8722;1)/4</tspan></text>
+          <text x="0" y="58" font-size="11.5" fill="#000" font-family="Times New Roman">geometric and continuous, so no ties at the cut</text>
+          <path d="M0 100 C 96 100, 176 82, 286 58" fill="none" stroke="#000" stroke-width="2"/>
+          <line x1="0" y1="110" x2="286" y2="110" stroke="#000"/>
+          <g font-family="Times New Roman" font-size="11.5" fill="#000">
+            <text x="0" y="124">w = 1</text><text x="126" y="124">w = 3</text><text x="252" y="124">w = 5</text>
+          </g>
+
+          <rect x="316" y="44" width="66" height="26" rx="4" fill="#fff" stroke="#B0B0B0"/>
+          <rect x="390" y="44" width="66" height="26" rx="4" fill="#fff" stroke="#6E6E6E" stroke-width="1.3"/>
+          <rect x="464" y="44" width="66" height="26" rx="4" fill="#fff" stroke="#000" stroke-width="2"/>
+          <g font-family="Times New Roman" font-size="11.5" fill="#000" text-anchor="middle">
+            <text x="349" y="61">low</text><text x="423" y="61">base</text><text x="497" y="61">high</text>
+          </g>
+          <text x="316" y="34" font-size="11.5" fill="#000" font-family="Times New Roman">scenario factor on one-off work only</text>
+          <text x="316" y="90" font-size="11.5" fill="#000" font-family="Times New Roman">size factor = (N / median N)<tspan font-size="8" dy="-5">0.2</tspan></text>
+          <text x="316" y="108" font-size="11.5" fill="#000" font-family="Times New Roman">clipped to [0.75, 1.35]: course size</text>
+          <text x="316" y="122" font-size="11.5" fill="#000" font-family="Times New Roman">should not dominate the budget</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 6 -->
+<div class="row">
+  <div class="stage">CIPA<br>decisions</div>
+  <div class="lane">
+    <div class="card panel" style="width:452px">
+      <div>
+        <div class="ctitle">Each cell placed by cost and evidence</div>
+        <svg width="420" height="176" viewBox="0 0 420 176">
+          <line x1="76" y1="10" x2="76" y2="134" stroke="#9E9E9E"/>
+          <line x1="396" y1="10" x2="396" y2="134" stroke="#9E9E9E"/>
+          <line x1="76" y1="10" x2="396" y2="10" stroke="#9E9E9E"/>
+          <line x1="76" y1="134" x2="396" y2="134" stroke="#9E9E9E"/>
+          <line x1="76" y1="72" x2="396" y2="72" stroke="#9E9E9E"/>
+          <line x1="236" y1="10" x2="236" y2="134" stroke="#9E9E9E"/>
+          <rect x="236" y="72" width="160" height="62" fill="#fff" stroke="#000" stroke-width="2"/>
+          <g font-family="Times New Roman" font-size="13" fill="#000">
+            <text x="90" y="38">cheap &#183; strong</text><text x="250" y="38">costly &#183; strong</text>
+            <text x="90" y="100">cheap &#183; weak</text><text x="250" y="100">costly &#183; weak</text>
+          </g>
+          <text x="250" y="122" font-size="12" fill="#000" font-style="italic" font-family="Times New Roman">actionable</text>
+          <text x="128" y="150" font-size="11.5" fill="#000" font-family="Times New Roman">x cut: course median cost</text>
+          <text x="152" y="166" font-size="11.5" fill="#000" font-family="Times New Roman">y cut: aspect norm</text>
+        </svg>
+        <div class="caption">an interval overlapping the norm leaves the cell unplaced</div>
+        <div class="caption">cost cut is within a course, evidence cut is within an aspect</div>
+      </div>
+    </div>
+    <div class="arrow">&#8594;</div>
+    <div class="card panel" style="width:552px">
+      <div>
+        <div class="ctitle">Tiering rule</div>
+        <table class="mini">
+          <tr><th>Tier</th><th>Trigger</th><th>Meaning</th><th>Order</th></tr>
+          <tr><td>A</td><td class="l">performance below the floor</td><td class="l">clear deficit</td><td>cheapest first</td></tr>
+          <tr><td>B</td><td class="l">below norm, above floor</td><td class="l">relative gap</td><td>cheapest first</td></tr>
+          <tr><td>&#8212;</td><td class="l">interval overlaps the norm</td><td class="l">no verdict</td><td>budget only</td></tr>
+        </table>
+        <div class="caption">cost orders inside a tier; salience decides what enters the budget list</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

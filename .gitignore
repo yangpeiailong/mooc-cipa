@@ -1,0 +1,33 @@
+# ---- raw text and per-review model outputs (platform terms; never publish) ----
+*.jsonl
+preds/
+**/preds/
+ids_en_bulk_retry.txt
+
+# ---- run artefacts ----
+*.log
+RUNNING.lock
+STOP
+
+# ---- manuscript drafts, expert scoring sheets, annotation forms (not public) ----
+*.docx
+*.xlsx
+*樊超*
+*秦勇*
+*cxl*
+*标注单*
+*复标单*
+
+# ---- one-off screenshots used while checking figure layout ----
+crop*.png
+
+# ---- python ----
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# ---- OS ----
+desktop.ini
+Thumbs.db
+.DS_Store

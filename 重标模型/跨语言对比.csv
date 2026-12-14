@@ -1,0 +1,5 @@
+﻿model,zh_f1,en_f1,d_f1,zh_kappa
+deepseek_deepseek-flash,0.7405,0.7663,+0.0258,0.8399
+qwen_qwen3.8-max,0.7297,0.7626,+0.0329,0.8310
+deepseek_deepseek-flash-fast,0.7204,0.7475,+0.0271,0.8070
+glm_glm-5.4,0.6977,0.7565,+0.0588,0.8272

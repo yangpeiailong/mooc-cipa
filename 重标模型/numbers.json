@@ -1,0 +1,154 @@
+{
+  "n_cells": 252,
+  "n_courses": 28,
+  "n_aspects": 9,
+  "perf_low": 43,
+  "perf_high": 68,
+  "perf_none": 141,
+  "quad_cheap_strong": 74,
+  "quad_cheap_weak": 66,
+  "quad_costly_strong": 63,
+  "quad_costly_weak": 49,
+  "aspect_norm": {
+    "A2": 0.9478,
+    "A3": 0.8475,
+    "A5": 0.9275,
+    "A6": 0.9545,
+    "B2": 0.575,
+    "C2": 0.6418,
+    "D1": 0.9459,
+    "D2": 0.8959,
+    "E2": 0.9634
+  },
+  "cost_scenarios_person_days": {
+    "low": 2409,
+    "base": 3250,
+    "high": 4091
+  },
+  "tier_A": 5,
+  "tier_B": 3,
+  "actionable": [
+    {
+      "course": "有机化学",
+      "aspect": "B2",
+      "performance": 0.2071,
+      "ci_low": 0.0901,
+      "ci_high": 0.3242,
+      "cost_days": 3.1,
+      "attention": 0.065,
+      "tier": "A"
+    },
+    {
+      "course": "生理学",
+      "aspect": "B2",
+      "performance": 0.2907,
+      "ci_low": 0.1795,
+      "ci_high": 0.4019,
+      "cost_days": 3.3,
+      "attention": 0.0716,
+      "tier": "A"
+    },
+    {
+      "course": "工程力学",
+      "aspect": "C2",
+      "performance": 0.2674,
+      "ci_low": 0.0397,
+      "ci_high": 0.4951,
+      "cost_days": 4.8,
+      "attention": 0.0248,
+      "tier": "A"
+    },
+    {
+      "course": "高等数学（一）",
+      "aspect": "C2",
+      "performance": 0.3728,
+      "ci_low": 0.2181,
+      "ci_high": 0.5276,
+      "cost_days": 5.2,
+      "attention": 0.0497,
+      "tier": "A"
+    },
+    {
+      "course": "C语言程序设计(上)",
+      "aspect": "C2",
+      "performance": 0.2918,
+      "ci_low": 0.1711,
+      "ci_high": 0.4124,
+      "cost_days": 5.5,
+      "attention": 0.053,
+      "tier": "A"
+    },
+    {
+      "course": "宏观经济学",
+      "aspect": "A5",
+      "performance": 0.7865,
+      "ci_low": 0.6989,
+      "ci_high": 0.8741,
+      "cost_days": 9.8,
+      "attention": 0.0536,
+      "tier": "B"
+    },
+    {
+      "course": "摄影基础",
+      "aspect": "A5",
+      "performance": 0.9046,
+      "ci_low": 0.8761,
+      "ci_high": 0.9332,
+      "cost_days": 11.6,
+      "attention": 0.126,
+      "tier": "B"
+    },
+    {
+      "course": "细胞生物学",
+      "aspect": "A2",
+      "performance": 0.8776,
+      "ci_low": 0.828,
+      "ci_high": 0.9272,
+      "cost_days": 13.4,
+      "attention": 0.0757,
+      "tier": "B"
+    }
+  ],
+  "accuracy": {
+    "deepseek:deepseek-flash": {
+      "macro_f1": 0.7405,
+      "unit_cost": 3.92,
+      "kappa": 0.8209
+    },
+    "qwen:qwen3.8-max": {
+      "macro_f1": 0.7297,
+      "unit_cost": 24.58,
+      "kappa": 0.801
+    },
+    "qwen:qwen4-max": {
+      "macro_f1": 0.7203,
+      "unit_cost": 12.43,
+      "kappa": 0.8121
+    },
+    "deepseek:deepseek-v4-pro": {
+      "macro_f1": 0.7035,
+      "unit_cost": 21.12,
+      "kappa": 0.7659
+    },
+    "glm:glm-5.4": {
+      "macro_f1": 0.6977,
+      "unit_cost": 6.39,
+      "kappa": 0.7969
+    },
+    "glm:glm-5.3": {
+      "macro_f1": 0.6959,
+      "unit_cost": 6.23,
+      "kappa": 0.762
+    },
+    "hand-written keyword dictionary": {
+      "macro_f1": 0.5062,
+      "unit_cost": 0.0,
+      "kappa": 0.4755
+    },
+    "bert-base-chinese (5-fold CV)": {
+      "macro_f1": 0.4188,
+      "unit_cost": 0.0,
+      "kappa": 0.4174
+    }
+  }
+}
