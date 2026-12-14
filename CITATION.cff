@@ -12,7 +12,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-14"
 license: MIT
-repository-code: "https://github.com/<owner>/mooc-cipa"
+repository-code: "https://github.com/yangpeiailong/mooc-cipa"
 keywords:
   - MOOC
   - course improvement prioritisation
