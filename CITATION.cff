@@ -1,13 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this code or the derived tables, please cite the paper (and this repository)."
-title: "Cost-importance-performance analysis of MOOC course improvement priorities under limited resources"
+title: "Cost-importance-performance analysis of MOOC course aspects: replacing the importance axis of IPA with the measured cost of improvement"
 abstract: >-
   Pipeline, cost model and derived course-level results for prioritising MOOC course
-  improvements by cost, attention and performance, with Beta-binomial posterior estimates
-  and a two-tier action list.
+  improvements by cost, attention and performance, with Beta-binomial posterior estimates,
+  a validated zero-shot labelling layer and a two-tier action list.
 authors:
   - family-names: "Yang"
     given-names: "Pei"
+    affiliation: "Chengdu University of Technology"
+  - family-names: "Qin"
+    given-names: "Yong"
+    affiliation: "Chengdu University of Technology"
+  - family-names: "Luo"
+    given-names: "Yuyan"
     affiliation: "Chengdu University of Technology"
 version: "1.0.0"
 date-released: "2026-12-14"

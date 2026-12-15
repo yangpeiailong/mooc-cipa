@@ -32,6 +32,17 @@ desktop.ini
 Thumbs.db
 .DS_Store
 
+# ---- manuscripts and submission bundle (never public) ----
+正文骨架_*
+投稿包_ESWA/
+投稿图件/
+
 # local helper
 login_github.ps1
 
+
+# ---- TIFFs go to Release assets / Zenodo, not into git history ----
+重标模型/*.tif
+
+# internal planning notes
+GitHub_发布清单*.md
