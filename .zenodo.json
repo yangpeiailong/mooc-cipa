@@ -1,0 +1,39 @@
+{
+  "title": "Cost-importance-performance analysis of MOOC course aspects: replacing the importance axis of IPA with the measured cost of improvement",
+  "upload_type": "software",
+  "description": "<p>Code, de-identified data tables and figures for the manuscript <em>Cost-importance-performance analysis of MOOC course aspects: replacing the importance axis of IPA with the measured cost of improvement</em> (Yang, Qin &amp; Luo).</p><p>The release contains the two-gate aspect system, the zero-shot labelling pipeline with its double-coded validation (1,170 reviews x 17 candidate aspects = 19,890 codings; macro-averaged F1 0.74, Cohen's kappa 0.759), the expert-weight cost model, the Beta-binomial posterior and three-state verdict rule, the two-tier action list for 252 course-aspect cells over 28 courses, and the exact code that produces the six figures and nine tables of the paper.</p><p>Raw review text is not redistributed (platform terms of service). De-identified release tables are in <code>data/</code>, figure files under paper numbering in <code>figures/</code>, per-aspect agreement in <code>results/</code>.</p><p>Code: MIT. Tables and figures: CC BY 4.0.</p>",
+  "creators": [
+    {
+      "name": "Yang, Pei",
+      "affiliation": "College of Management Science, Chengdu University of Technology"
+    },
+    {
+      "name": "Qin, Yong",
+      "affiliation": "College of Management Science, Chengdu University of Technology"
+    },
+    {
+      "name": "Luo, Yuyan",
+      "affiliation": "College of Management Science, Chengdu University of Technology"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "MOOC",
+    "course improvement prioritisation",
+    "cost-importance-performance analysis",
+    "aspect-based sentiment analysis",
+    "large language models",
+    "uncertainty quantification",
+    "Beta-binomial model"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yangpeiailong/mooc-cipa",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "communities": [],
+  "language": "eng"
+}
