@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or the derived tables, please cite the paper (and this repository)."
-title: "Cost-importance-performance analysis of MOOC course aspects: replacing the importance axis of IPA with the measured cost of improvement"
+title: "What to fix first, and what it costs: cost-importance-performance analysis of MOOC courses from LLM-labelled bilingual reviews"
 abstract: >-
   Pipeline, cost model and derived course-level results for prioritising MOOC course
   improvements by cost, attention and performance, with Beta-binomial posterior estimates,

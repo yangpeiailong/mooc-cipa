@@ -1,7 +1,6 @@
 # Cost–Importance–Performance Analysis of MOOC Courses
 
-Code, derived tables and figures for the paper **“Cost–importance–performance analysis of MOOC course
-aspects: replacing the importance axis of IPA with the measured cost of improvement”** (Pei Yang,
+Code, derived tables and figures for the paper **“What to fix first, and what it costs: cost–importance–performance analysis of MOOC courses from LLM-labelled bilingual reviews”** (Pei Yang,
 Yong Qin, Yuyan Luo; Chengdu University of Technology; target journal: *Expert Systems with
 Applications*). Release `v1.1` corresponds to the submitted manuscript: six figures, nine tables.
 
