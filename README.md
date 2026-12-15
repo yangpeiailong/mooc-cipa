@@ -3,7 +3,9 @@
 Code, derived tables and figures for the paper **“Cost–importance–performance analysis of MOOC course
 aspects: replacing the importance axis of IPA with the measured cost of improvement”** (Pei Yang,
 Yong Qin, Yuyan Luo; Chengdu University of Technology; target journal: *Expert Systems with
-Applications*). Release `v1.0` corresponds to the submitted manuscript: six figures, nine tables.
+Applications*). Release `v1.1` corresponds to the submitted manuscript: six figures, nine tables.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25217179.svg)](https://doi.org/10.5281/zenodo.25217179)
 
 The question is not *what students complain about* but *what a course team should fix first, and at
 what cost*. The repository contains the two-gate aspect system, the zero-shot labelling pipeline with
@@ -125,4 +127,4 @@ Requests for raw text can be directed to the corresponding author, subject to pl
 
 ## Citation and licence
 
-See `CITATION.cff`. Code is released under the MIT licence; the tables and figures under CC BY 4.0.
+Archived release: **https://doi.org/10.5281/zenodo.25217179**. See `CITATION.cff`. Code is released under the MIT licence; the tables and figures under CC BY 4.0.

@@ -15,10 +15,11 @@ authors:
   - family-names: "Luo"
     given-names: "Yuyan"
     affiliation: "Chengdu University of Technology"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-14"
 license: MIT
 repository-code: "https://github.com/yangpeiailong/mooc-cipa"
+doi: "10.5281/zenodo.25217179"
 keywords:
   - MOOC
   - course improvement prioritisation
